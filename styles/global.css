@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --brand-color-light: #7E57C2;
+    --brand-color-dark: #4527A0;
+    --bg-color: #0E0E1A;
+    --stroke-color: #1A1A2C;
+    --text-color-primary: #F0F2F5; 
+    --text-color-secondary: #BDBDBD; 
+}
+
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color-primary);
+}
