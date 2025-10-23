@@ -1,9 +1,11 @@
 #primary{
     padding-block: 20px;
 
-    display: flex;
-    align-items: center;
-    gap: 8px;
+    div{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
 
     /* nesting css */
     div:nth-child(2){
@@ -13,6 +15,8 @@
     div:nth-child(3){
         justify-self: end;
     }
+
+    
 }
 
 #secondary{
@@ -21,3 +25,4 @@
     border-inline: none;
     justify-content: space-between
 }
+
